@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Simulador interactivo de transformación digital para Coordinadora: Automatización con RPA, optimización de rutas por IA y seguridad centralizada.">
+    <title>Coordinadora Digital Hub - Simulador de Transformación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Chart.js para visualizaciones financieras y de ROI -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo" id="navLogo">
+                <div class="logo-box"><i class="fas fa-cube"></i></div>
+                <span>Coordinadora<span class="accent">Digital</span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active">Inicio</a></li>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#problemas">Diagnóstico</a></li>
+                <li><a href="#simulador-roi">ROI</a></li>
+                <li><a href="#simulador-ia">Simulador IA</a></li>
+                <li><a href="#simulador-rpa">Sandbox RPA</a></li>
+                <li><a href="#simulador-seguridad">Seguridad</a></li>
+                <li><a href="#roadmap">Plan</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sección Hero Principal -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-particles" id="particles"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span></span> Hub de Transformación Digital 2026
+                </div>
+                <h1>Impulsando el Futuro de <span class="gradient-text-yellow">Coordinadora</span></h1>
+                <p class="hero-subtitle">Visualiza y simula en tiempo real la integración de Inteligencia Artificial,
+                    RPA y bases de datos unificadas en la red logística líder de Colombia.</p>
+                <div class="hero-actions">
+                    <a href="#simulador-ia" class="btn-primary" id="btnExplore">
+                        <span>Iniciar Simuladores</span>
+                        <i class="fas fa-play"></i>
+                    </a>
+                    <a href="#roadmap" class="btn-secondary">
+                        <span>Ver Plan de Ruta</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-globe"></div>
+                <div class="floating-node node-1"><i class="fas fa-robot"></i> RPA Activo</div>
+                <div class="floating-node node-2"><i class="fas fa-brain"></i> Algoritmo IA</div>
+                <div class="floating-node node-3"><i class="fas fa-database"></i> Cloud DB</div>
+                <div class="floating-node node-4"><i class="fas fa-shield-alt"></i> Cripto Sec</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perfil Corporativo -->
+    <section class="section" id="perfil">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag">Perfil Corporativo</span>
+                <h2>Conoce a <span class="gradient-text-yellow">Coordinadora</span></h2>
+                <p>La red logística y de distribución física de mercancías más sólida de Colombia.</p>
+            </div>
+            <div class="perfil-grid">
+                <div class="perfil-card glass-panel fade-in-observe">
+                    <div class="perfil-icon"><i class="fas fa-building"></i></div>
+                    <h3>Nombre Corporativo</h3>
+                    <p>Coordinadora Mercantil</p>
+                </div>
+                <div class="perfil-card glass-panel yellow-card fade-in-observe">
+                    <div class="perfil-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Sector Clave</h3>
+                    <p>Transporte y Logística</p>
+                </div>
+                <div class="perfil-card glass-panel fade-in-observe">
+                    <div class="perfil-icon"><i class="fas fa-users"></i></div>
+                    <h3>Dimensión</h3>
+                    <p>Empresa de Gran Escala</p>
+                </div>
+                <div class="perfil-card glass-panel yellow-card fade-in-observe">
+                    <div class="perfil-icon"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Cobertura</h3>
+                    <p>Nacional y de Carga Aérea</p>
+                </div>
+            </div>
+            <div class="perfil-decoration glass-panel fade-in-observe">
+                <div class="deco-line"></div>
+                <div class="deco-node">
+                    <div class="node-circle"><i class="fas fa-box-open"></i></div>
+                    <span>1. Recepción</span>
+                </div>
+                <div class="deco-node node-highlight">
+                    <div class="node-circle"><i class="fas fa-sort-amount-down"></i></div>
+                    <span>2. Clasificación</span>
+                </div>
+                <div class="deco-node">
+                    <div class="node-circle"><i class="fas fa-route"></i></div>
+                    <span>3. Ruta de Envío</span>
+                </div>
+                <div class="deco-node node-highlight">
+                    <div class="node-circle"><i class="fas fa-home"></i></div>
+                    <span>4. Destino Final</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diagnóstico Operativo -->
+    <section class="section section-dark" id="problemas">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-warning">Diagnóstico Actual</span>
+                <h2>Desafíos <span class="gradient-text">Detectados</span></h2>
+                <p>Áreas de oportunidad críticas identificadas para implementar automatizaciones logísticas.</p>
+            </div>
+            <div class="problems-grid">
+                <div class="problem-card glass-panel fade-in-observe">
+                    <div class="problem-number">01</div>
+                    <div class="problem-icon-wrap"><i class="fas fa-hand-paper"></i></div>
+                    <h3>Cargas Manuales Repetitivas</h3>
+                    <p>La digitalización manual de guías físicas a sistemas de facturación consume valioso tiempo de
+                        operarios y genera cuellos de botella.</p>
+                    <div class="problem-impact-indicator">
+                        <span class="impact-text">Impacto</span>
+                        <div class="impact-progress">
+                            <div class="impact-fill-red" style="width: 85%"></div>
+                        </div>
+                        <span class="impact-value-tag">Alto (85%)</span>
+                    </div>
+                </div>
+                <div class="problem-card glass-panel fade-in-observe">
+                    <div class="problem-number">02</div>
+                    <div class="problem-icon-wrap"><i class="fas fa-network-wired"></i></div>
+                    <h3>Información Desconectada</h3>
+                    <p>La sincronización diferida entre bases de datos de despachos locales y centrales dificulta la
+                        trazabilidad inmediata de flotas.</p>
+                    <div class="problem-impact-indicator">
+                        <span class="impact-text">Impacto</span>
+                        <div class="impact-progress">
+                            <div class="impact-fill-red" style="width: 75%"></div>
+                        </div>
+                        <span class="impact-value-tag">Alto (75%)</span>
+                    </div>
+                </div>
+                <div class="problem-card glass-panel fade-in-observe">
+                    <div class="problem-number">03</div>
+                    <div class="problem-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Vulnerabilidad de Datos</h3>
+                    <p>El manejo descentralizado de archivos planos o físicos eleva el riesgo de pérdidas de información
+                        sensible y errores de despacho.</p>
+                    <div class="problem-impact-indicator">
+                        <span class="impact-text">Impacto</span>
+                        <div class="impact-progress">
+                            <div class="impact-fill-red" style="width: 90%"></div>
+                        </div>
+                        <span class="impact-value-tag">Crítico (90%)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR 1: ROI Y AHORRO OPERATIVO -->
+    <section class="section" id="simulador-roi">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-accent">Simulador de ROI</span>
+                <h2>Calculadora de <span class="gradient-text-yellow">Retorno de Inversión</span></h2>
+                <p>Interactúa con los controles para estimar las horas de trabajo y costos anuales que Coordinadora
+                    puede ahorrar.</p>
+            </div>
+            <div class="roi-container glass-panel fade-in-observe">
+                <div class="roi-controls">
+                    <!-- Control 1 -->
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="sliderShipments">Envíos Diarios Pendientes:</label>
+                            <span class="slider-value" id="valShipments">1,200</span>
+                        </div>
+                        <input type="range" id="sliderShipments" min="100" max="5000" step="50" value="1200"
+                            class="custom-range">
+                    </div>
+                    <!-- Control 2 -->
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="sliderTime">Minutos por Envío (Manual):</label>
+                            <span class="slider-value" id="valTime">8 min</span>
+                        </div>
+                        <input type="range" id="sliderTime" min="2" max="20" step="1" value="8" class="custom-range">
+                    </div>
+                    <!-- Control 3 -->
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="sliderCost">Costo por Hora Laboral (COP):</label>
+                            <span class="slider-value" id="valCost">$18,000</span>
+                        </div>
+                        <input type="range" id="sliderCost" min="10000" max="45000" step="500" value="18000"
+                            class="custom-range">
+                    </div>
+
+                    <div class="roi-metrics-grid">
+                        <div class="roi-metric-item">
+                            <h4>Horas Manuales / Año</h4>
+                            <span class="val" id="metricManualHours">48,000h</span>
+                        </div>
+                        <div class="roi-metric-item highlight-metric">
+                            <h4>Horas con RPA / Año</h4>
+                            <span class="val" id="metricRpaHours">4,800h</span>
+                        </div>
+                        <div class="roi-metric-item">
+                            <h4>Costo Manual Anual</h4>
+                            <span class="val" id="metricManualCost">$86.4M</span>
+                        </div>
+                        <div class="roi-metric-item highlight-metric">
+                            <h4>Ahorro Neto Estimado</h4>
+                            <span class="val" id="metricSavings">$73.4M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roi-display">
+                    <div class="chart-wrapper">
+                        <canvas id="roiChart"></canvas>
+                    </div>
+                    <div class="roi-summary">
+                        <p><i class="fas fa-info-circle text-accent"></i> Con el volumen actual de despachos,
+                            automatizar con RPA el ingreso de guías reduce el tiempo operativo en un
+                            <strong>90%</strong>. El retorno del capital invertido (ROI) estimado se alcanza en
+                            <strong>6.8 meses</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR 2: LOGÍSTICA DE IA (RUTAS) -->
+    <section class="section section-dark" id="simulador-ia">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag">Simulador de Rutas IA</span>
+                <h2>Optimización Dinámica de <span class="gradient-text">Logística</span></h2>
+                <p>Compara el despacho tradicional frente al despacho inteligente guiado por algoritmos de Inteligencia
+                    Artificial.</p>
+            </div>
+            <div class="simulator-layout">
+                <div class="sim-sidebar">
+                    <div class="sim-modes-selector">
+                        <button class="mode-btn active-manual" id="btnModeManual">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <span>Despacho Manual</span>
+                        </button>
+                        <button class="mode-btn" id="btnModeAI">
+                            <i class="fas fa-brain"></i>
+                            <span>Optimizado con IA</span>
+                        </button>
+                    </div>
+
+                    <div class="sim-metrics-box glass-panel">
+                        <h3>Métricas de Eficiencia</h3>
+                        <div class="sim-metric-row">
+                            <div class="sim-metric-info">
+                                <span class="sim-metric-label">Tiempo Medio de Entrega</span>
+                                <span class="sim-metric-value" id="valDeliveryTime">32.4 Horas</span>
+                            </div>
+                            <div class="sim-metric-bar">
+                                <div class="sim-metric-fill red" id="barDeliveryTime" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="sim-metric-row">
+                            <div class="sim-metric-info">
+                                <span class="sim-metric-label">Eficiencia de Rutas</span>
+                                <span class="sim-metric-value" id="valRouteEfficiency">52%</span>
+                            </div>
+                            <div class="sim-metric-bar">
+                                <div class="sim-metric-fill red" id="barRouteEfficiency" style="width: 52%"></div>
+                            </div>
+                        </div>
+                        <div class="sim-metric-row">
+                            <div class="sim-metric-info">
+                                <span class="sim-metric-label">Ahorro de Combustible</span>
+                                <span class="sim-metric-value" id="valFuelSavings">0%</span>
+                            </div>
+                            <div class="sim-metric-bar">
+                                <div class="sim-metric-fill red" id="barFuelSavings" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-card-wrapper glass-panel">
+                    <div class="map-overlay-info manual-overlay" id="mapOverlay">
+                        <div class="pulse-dot red" id="overlayPulse"></div>
+                        <span id="overlayText">Monitoreando Envío Manual</span>
+                    </div>
+                    <canvas class="canvas-map" id="mapCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR 3: BOT RPA SANDBOX -->
+    <section class="section" id="simulador-rpa">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-warning">Sandbox de Automatización</span>
+                <h2>Simulador de <span class="gradient-text-yellow">Bot RPA</span></h2>
+                <p>Observa cómo un asistente robótico virtual automatiza la digitalización e ingreso de guías
+                    pendientes.</p>
+            </div>
+            <div class="rpa-grid">
+                <!-- Origen de datos (Excel) -->
+                <div class="rpa-source-card glass-panel fade-in-observe">
+                    <div class="card-title-bar">
+                        <h3><i class="fas fa-file-excel"></i> Guías Pendientes (Excel)</h3>
+                        <span class="badge-source">Fila de Entrada</span>
+                    </div>
+                    <div class="rpa-table-wrapper">
+                        <table class="rpa-table" id="rpaTable">
+                            <thead>
+                                <tr>
+                                    <th>ID Guía</th>
+                                    <th>Destinatario</th>
+                                    <th>Ciudad</th>
+                                    <th>Peso (kg)</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr id="rpa-row-0">
+                                    <td>CO-9081</td>
+                                    <td>M. Rodríguez</td>
+                                    <td>Bogotá</td>
+                                    <td>5.2</td>
+                                    <td><span class="status-badge pending" id="status-0">Pendiente</span></td>
+                                </tr>
+                                <tr id="rpa-row-1">
+                                    <td>CO-9082</td>
+                                    <td>S. Gómez</td>
+                                    <td>Medellín</td>
+                                    <td>12.0</td>
+                                    <td><span class="status-badge pending" id="status-1">Pendiente</span></td>
+                                </tr>
+                                <tr id="rpa-row-2">
+                                    <td>CO-9083</td>
+                                    <td>F. Morales</td>
+                                    <td>Cali</td>
+                                    <td>1.8</td>
+                                    <td><span class="status-badge pending" id="status-2">Pendiente</span></td>
+                                </tr>
+                                <tr id="rpa-row-3">
+                                    <td>CO-9084</td>
+                                    <td>A. Patiño</td>
+                                    <td>Barranquilla</td>
+                                    <td>8.5</td>
+                                    <td><span class="status-badge pending" id="status-3">Pendiente</span></td>
+                                </tr>
+                                <tr id="rpa-row-4">
+                                    <td>CO-9085</td>
+                                    <td>C. Pardo</td>
+                                    <td>Bucaramanga</td>
+                                    <td>3.1</td>
+                                    <td><span class="status-badge pending" id="status-4">Pendiente</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Destino de datos (ERP Coordinadora) -->
+                <div class="rpa-dest-card glass-panel fade-in-observe">
+                    <div class="card-title-bar">
+                        <h3><i class="fas fa-database"></i> ERP Central Coordinadora</h3>
+                        <span class="badge-dest">Aplicación ERP</span>
+                    </div>
+                    <div class="sim-erp-form">
+                        <div class="erp-field">
+                            <label>ID Guía de Envío:</label>
+                            <input type="text" id="erpGuid" readonly placeholder="-">
+                        </div>
+                        <div class="erp-field">
+                            <label>Destinatario:</label>
+                            <input type="text" id="erpClient" readonly placeholder="-">
+                        </div>
+                        <div class="erp-field">
+                            <label>Ciudad de Destino:</label>
+                            <input type="text" id="erpCity" readonly placeholder="-">
+                        </div>
+                        <div class="erp-field">
+                            <label>Peso Declarado:</label>
+                            <input type="text" id="erpWeight" readonly placeholder="-">
+                        </div>
+                    </div>
+                    <div class="erp-db-preview">
+                        <h4>Últimos Registros del Servidor</h4>
+                        <div class="erp-db-list" id="erpDbList">
+                            <!-- Inyectados por JS -->
+                            <div class="erp-db-item info-empty"
+                                style="color: var(--text-muted); text-align: center; justify-content: center;">Base de
+                                datos en espera...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controles del Bot -->
+                <div class="rpa-control-panel glass-panel fade-in-observe">
+                    <div class="rpa-terminal" id="rpaTerminal">
+                        <div class="terminal-line info">[14:38:00] BOT: Inicializado y esperando orden.</div>
+                    </div>
+                    <div class="rpa-btn-wrap">
+                        <button class="btn-rpa" id="btnRunRpa">
+                            <i class="fas fa-play"></i>
+                            <span>Ejecutar Bot RPA</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR 4: SEGURIDAD Y CENTRALIZACIÓN -->
+    <section class="section section-dark" id="simulador-seguridad">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-accent">Unificación y Ciberseguridad</span>
+                <h2>Consolidación Segura de <span class="gradient-text">Datos</span></h2>
+                <p>Simula cómo los archivos locales y bases de datos aisladas se unifican de manera segura bajo
+                    encriptación SSL/AES-256.</p>
+            </div>
+
+            <div class="glass-panel fade-in-observe" style="padding: 40px;">
+                <div class="sec-visual-container" id="secVisualContainer">
+                    <!-- Layer 1: Sources -->
+                    <div class="sec-nodes-layer">
+                        <div class="sec-source-node">
+                            <div class="source-icon"><i class="fas fa-file-csv"></i></div>
+                            <span>Hojas Locales</span>
+                        </div>
+                        <div class="sec-source-node">
+                            <div class="source-icon"><i class="fas fa-server"></i></div>
+                            <span>CRM Antiguo</span>
+                        </div>
+                        <div class="sec-source-node">
+                            <div class="source-icon"><i class="fas fa-folder-open"></i></div>
+                            <span>Documentos PDF</span>
+                        </div>
+                    </div>
+
+                    <!-- Layer 2: Encryption Gateway -->
+                    <div class="sec-gateway-layer">
+                        <div class="shield-gateway" id="secShield">
+                            <i class="fas fa-shield-alt"></i>
+                            <span id="shieldText">Filtro de Seguridad Inactivo</span>
+                        </div>
+                    </div>
+
+                    <!-- Layer 3: Central secure database -->
+                    <div class="sec-dest-layer">
+                        <div class="dest-db-node">
+                            <div class="dest-db-icon" id="destDbIcon"><i class="fas fa-database"></i></div>
+                            <span>Base de Datos Centralizada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sec-control-panel">
+                    <div class="sec-info-text">
+                        <h3 id="secStatusTitle">Operación Desconectada y Sin Encriptar</h3>
+                        <p id="secStatusDesc">Los despachos se almacenan localmente en formatos vulnerables a fugas de
+                            seguridad y fallas de hardware.</p>
+                    </div>
+                    <button class="btn-encrypt" id="btnEncrypt">
+                        <i class="fas fa-lock"></i>
+                        <span>Encriptar y Sincronizar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnologías a Implementar -->
+    <section class="section" id="tecnologias">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag">Arquitectura Técnica</span>
+                <h2>Tecnologías a <span class="gradient-text-yellow">Desplegar</span></h2>
+                <p>Herramientas avanzadas integradas bajo estándares mundiales de desarrollo digital.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card glass-panel fade-in-observe">
+                    <div class="tech-glow-effect"></div>
+                    <div class="tech-icon-circle"><i class="fas fa-robot"></i></div>
+                    <h3>Bots RPA</h3>
+                    <div class="tech-subtitle">UIPath & PowerAutomate</div>
+                    <ul class="tech-benefit-list">
+                        <li><i class="fas fa-check-circle"></i> Ejecución de ingreso de datos 24/7.</li>
+                        <li><i class="fas fa-check-circle"></i> Integración a nivel de interfaz (UI).</li>
+                        <li><i class="fas fa-check-circle"></i> Cero errores tipográficos de despacho.</li>
+                    </ul>
+                    <div class="tech-readiness">
+                        <div class="tech-readiness-label">
+                            <span>Madurez de Integración</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="readiness-bar">
+                            <div class="readiness-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-card glass-panel fade-in-observe">
+                    <div class="tech-glow-effect"></div>
+                    <div class="tech-icon-circle"><i class="fas fa-brain"></i></div>
+                    <h3>Inteligencia Artificial</h3>
+                    <div class="tech-subtitle">Machine Learning & Python</div>
+                    <ul class="tech-benefit-list">
+                        <li><i class="fas fa-check-circle"></i> Predicción del volumen de despachos.</li>
+                        <li><i class="fas fa-check-circle"></i> Agrupamiento y ruteo dinámico.</li>
+                        <li><i class="fas fa-check-circle"></i> Mitigación activa de congestión vial.</li>
+                    </ul>
+                    <div class="tech-readiness">
+                        <div class="tech-readiness-label">
+                            <span>Capacidad Algorítmica</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="readiness-bar">
+                            <div class="readiness-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-card glass-panel yellow-tech fade-in-observe">
+                    <div class="tech-glow-effect"></div>
+                    <div class="tech-icon-circle"><i class="fas fa-database"></i></div>
+                    <h3>Servidor Centralizado</h3>
+                    <div class="tech-subtitle">PostgreSQL & Azure Cloud</div>
+                    <ul class="tech-benefit-list">
+                        <li><i class="fas fa-check-circle"></i> Información segura en un solo nodo.</li>
+                        <li><i class="fas fa-check-circle"></i> Respaldos diarios incrementales.</li>
+                        <li><i class="fas fa-check-circle"></i> API de conexión rápida en terminales.</li>
+                    </ul>
+                    <div class="tech-readiness">
+                        <div class="tech-readiness-label">
+                            <span>Estabilidad Operativa</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="readiness-bar">
+                            <div class="readiness-fill" style="width: 98%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan de Implementación / Gantt -->
+    <section class="section section-dark" id="roadmap">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-warning">Plan de Ruta</span>
+                <h2>Cronograma de <span class="gradient-text-yellow">Implementación</span></h2>
+                <p>Las 4 etapas ordenadas cronológicamente para garantizar una migración tecnológica fluida.</p>
+            </div>
+            <div class="roadmap-container glass-panel fade-in-observe" style="padding: 40px;">
+                <div class="roadmap-progress-track">
+                    <div class="roadmap-progress-fill" id="roadmapProgress"></div>
+                </div>
+                <div class="roadmap-grid">
+                    <div class="roadmap-card active" id="roadmap-card-0">
+                        <div class="phase-num">01</div>
+                        <h3>Preparación</h3>
+                        <span class="duration-tag"><i class="fas fa-clock"></i> 4 Semanas</span>
+                    </div>
+                    <div class="roadmap-card" id="roadmap-card-1">
+                        <div class="phase-num">02</div>
+                        <h3>Revisión</h3>
+                        <span class="duration-tag"><i class="fas fa-clock"></i> 6 Semanas</span>
+                    </div>
+                    <div class="roadmap-card" id="roadmap-card-2">
+                        <div class="phase-num">03</div>
+                        <h3>Marcha</h3>
+                        <span class="duration-tag"><i class="fas fa-clock"></i> 8 Semanas</span>
+                    </div>
+                    <div class="roadmap-card" id="roadmap-card-3">
+                        <div class="phase-num">04</div>
+                        <h3>Capacitación</h3>
+                        <span class="duration-tag"><i class="fas fa-clock"></i> 4 Semanas</span>
+                    </div>
+                </div>
+
+                <div class="roadmap-details-box" id="roadmapDetails">
+                    <!-- Los detalles cambian mediante JavaScript al hacer clic -->
+                    <div class="details-content">
+                        <h3>Fase 1: Preparación <span class="phase-label-blue">Activa</span></h3>
+                        <p>Esta fase comprende el análisis detallado de los cuellos de botella actuales en las sedes
+                            principales de Coordinadora y la estructuración del servidor seguro en la nube.</p>
+                        <div class="details-tasks-grid">
+                            <div class="details-task-item"><i class="fas fa-check-circle"></i> Mapear el flujo manual de
+                                despacho.</div>
+                            <div class="details-task-item"><i class="fas fa-check-circle"></i> Diseñar arquitectura de
+                                base de datos en Azure.</div>
+                            <div class="details-task-item"><i class="fas fa-check-circle"></i> Configurar entornos de
+                                seguridad básicos.</div>
+                            <div class="details-task-item"><i class="fas fa-check-circle"></i> Definir KPIs
+                                operacionales del proyecto.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Clave -->
+    <section class="section" id="beneficios">
+        <div class="container">
+            <div class="section-header fade-in-observe">
+                <span class="section-tag tag-accent">Valor Operativo</span>
+                <h2>Beneficios <span class="gradient-text-yellow">Clave Proyectados</span></h2>
+                <p>Resultados medibles y garantizados tras la implementación completa de la transformación.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card glass-panel fade-in-observe">
+                    <div class="benefit-icon-box"><i class="fas fa-wallet"></i></div>
+                    <h3>Menor Costo Operativo</h3>
+                    <p>Reducción sustancial del costo de digitalización de guías al eliminar procesamiento redundante
+                        manual.</p>
+                    <div class="benefit-comparison">
+                        <div class="compare-row">
+                            <span class="compare-label">Antes</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gray" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="compare-row">
+                            <span class="compare-label">Después</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gradient-blue" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefit-card glass-panel fade-in-observe">
+                    <div class="benefit-icon-box"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Mayor Agilidad de Flota</h3>
+                    <p>Las rutas calculadas por IA evitan atascos y minimizan tiempos muertos de camiones recolectores.
+                    </p>
+                    <div class="benefit-comparison">
+                        <div class="compare-row">
+                            <span class="compare-label">Antes</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gray" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <div class="compare-row">
+                            <span class="compare-label">Después</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gradient-blue" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefit-card glass-panel fade-in-observe">
+                    <div class="benefit-icon-box"><i class="fas fa-user-shield"></i></div>
+                    <h3>Trazabilidad Blindada</h3>
+                    <p>Los clientes acceden al estado en vivo de su carga con seguridad de datos y sin pérdida de guías.
+                    </p>
+                    <div class="benefit-comparison">
+                        <div class="compare-row">
+                            <span class="compare-label">Antes</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gray" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div class="compare-row">
+                            <span class="compare-label">Después</span>
+                            <div class="compare-track">
+                                <div class="compare-fill gradient-blue" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-box"><i class="fas fa-cube"></i></div>
+                        <span>Coordinadora<span class="accent">Digital</span></span>
+                    </div>
+                    <p>Líderes en soluciones de transporte y distribución en Colombia. Impulsando la excelencia a través
+                        del desarrollo tecnológico integrado.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Simulaciones</h4>
+                    <a href="#simulador-roi">Calculadora de ROI</a>
+                    <a href="#simulador-ia">Logística Inteligente</a>
+                    <a href="#simulador-rpa">Sandbox de Bot RPA</a>
+                    <a href="#simulador-seguridad">Encriptación y Red</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Información</h4>
+                    <a href="#perfil">Perfil Coordinadora</a>
+                    <a href="#problemas">Diagnóstico y Retos</a>
+                    <a href="#tecnologias">Stack de Arquitectura</a>
+                    <a href="#roadmap">Fases de Despliegue</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Créditos</h4>
+                    <p>Proyecto de Transformación Operativa para Coordinadora Mercantil © 2026.</p>
+                    <p style="margin-top: 8px;">Diseñado para impulsar la agilidad y confiabilidad.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Todos los derechos reservados. Desarrollado con <span>💙</span> para Coordinadora.</p>
+                <p>Cali - Bogotá - Medellín - Barranquilla, Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

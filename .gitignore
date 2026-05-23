@@ -1,0 +1,7 @@
+# Ignore compressed archive files
+tic.rar
+*.rar
+*.zip
+
+# Ignore local VS Code settings
+.vscode/
